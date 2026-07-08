@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 460" width="400" height="460">
+  <!-- feet -->
+  <g stroke="#4A2E17" stroke-width="6" stroke-linecap="round">
+    <path d="M172,428 L160,448 M172,428 L172,450 M172,428 L184,448" fill="none" stroke-width="7"/>
+    <path d="M228,428 L216,448 M228,428 L228,450 M228,428 L240,448" fill="none" stroke-width="7"/>
+  </g>
+
+  <!-- body -->
+  <g stroke="#4A2E17" stroke-width="8" stroke-linejoin="round">
+    <path d="M200,252 C 262,252 292,302 288,358 C 284,406 240,430 200,430 C 160,430 116,406 112,358 C 108,302 138,252 200,252 Z" fill="#2BB6A3"/>
+    <ellipse cx="200" cy="330" rx="46" ry="58" fill="#FCEFC7"/>
+  </g>
+
+  <!-- wings -->
+  <g stroke="#4A2E17" stroke-width="7" stroke-linejoin="round">
+    <path d="M128,296 C 72,300 48,356 74,404 C 92,380 90,336 138,318 Z" fill="#2BB6A3"/>
+    <path d="M78,360 C 68,378 70,396 82,406 C 76,388 76,374 86,358 Z" fill="#F4A63E"/>
+
+    <path d="M272,296 C 328,300 352,356 326,404 C 308,380 310,336 262,318 Z" fill="#2BB6A3"/>
+    <path d="M322,360 C 332,378 330,396 318,406 C 324,388 324,374 314,358 Z" fill="#F4A63E"/>
+  </g>
+
+  <!-- lucky toy: Kasif Tabagi held at right wing tip -->
+  <g stroke="#4A2E17" stroke-width="5" stroke-linejoin="round">
+    <circle cx="322" cy="378" r="26" fill="#FCEFC7"/>
+    <path d="M322,352 L322,404 M322,378 L346,378 M322,378 L300,392 M322,378 L300,364" stroke-width="3.5"/>
+    <path d="M322,352 A26,26 0 0 1 346,378 L322,378 Z" fill="#F4A63E"/>
+    <path d="M322,378 L300,392 A26,26 0 0 1 300,364 Z" fill="#8FCB8A"/>
+  </g>
+
+  <!-- crest feathers -->
+  <g stroke="#4A2E17" stroke-width="6" stroke-linejoin="round">
+    <path d="M188,66 C 182,44 190,30 198,26 C 196,44 196,58 194,68 Z" fill="#E4483A"/>
+    <path d="M200,60 C 198,36 206,22 216,20 C 210,38 208,52 208,62 Z" fill="#E4483A"/>
+    <path d="M212,66 C 216,46 228,36 238,38 C 228,50 222,60 218,70 Z" fill="#E4483A"/>
+  </g>
+
+  <!-- head -->
+  <circle cx="200" cy="155" r="97" fill="#2BB6A3" stroke="#4A2E17" stroke-width="8"/>
+
+  <!-- beak -->
+  <g stroke="#4A2E17" stroke-width="6" stroke-linejoin="round">
+    <path d="M172,182 Q200,172 228,182 Q212,196 200,198 Q188,196 172,182 Z" fill="#F4A63E"/>
+    <path d="M182,198 Q200,206 218,198 Q210,214 200,216 Q190,214 182,198 Z" fill="#D97A2A"/>
+  </g>
+
+  <!-- face -->
+  <g>
+    <ellipse cx="166" cy="140" rx="18" ry="22" fill="#ffffff"/>
+    <ellipse cx="234" cy="140" rx="18" ry="22" fill="#ffffff"/>
+    <circle cx="167" cy="146" r="9" fill="#4A2E17"/>
+    <circle cx="235" cy="146" r="9" fill="#4A2E17"/>
+    <circle cx="171" cy="137" r="3.6" fill="#ffffff"/>
+    <circle cx="239" cy="137" r="3.6" fill="#ffffff"/>
+    <ellipse cx="142" cy="172" rx="15" ry="9" fill="#FFC2CE"/>
+    <ellipse cx="258" cy="172" rx="15" ry="9" fill="#FFC2CE"/>
+  </g>
+</svg>

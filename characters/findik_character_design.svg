@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 460" width="400" height="460">
+  <!-- tail (behind everything) -->
+  <g stroke="#4A2E17" stroke-width="7" stroke-linejoin="round">
+    <path d="M275,320 C 320,300 335,230 300,180 C 340,225 335,300 285,335 Z" fill="#D97A3D"/>
+    <path d="M300,190 C 322,222 318,262 292,285 C 305,255 305,220 292,200 Z" fill="#FFF3E0"/>
+  </g>
+
+  <!-- legs / feet -->
+  <g stroke="#4A2E17" stroke-width="7" stroke-linejoin="round">
+    <ellipse cx="172" cy="438" rx="27" ry="17" fill="#D97A3D"/>
+    <ellipse cx="228" cy="438" rx="27" ry="17" fill="#D97A3D"/>
+  </g>
+
+  <!-- body / tunic -->
+  <g stroke="#4A2E17" stroke-width="8" stroke-linejoin="round">
+    <path d="M200,250 C 260,250 292,300 288,360 C 284,410 240,432 200,432 C 160,432 116,410 112,360 C 108,300 140,250 200,250 Z" fill="#8FCB8A"/>
+    <circle cx="176" cy="330" r="5" fill="#ffffff" opacity="0.8"/>
+    <circle cx="222" cy="360" r="5" fill="#ffffff" opacity="0.8"/>
+    <circle cx="196" cy="400" r="5" fill="#ffffff" opacity="0.8"/>
+  </g>
+
+  <!-- arms -->
+  <g stroke="#4A2E17" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M124,300 Q92,330 100,368" fill="none" stroke-width="26"/>
+    <path d="M124,300 Q92,330 100,368" fill="none" stroke="#D97A3D" stroke-width="20"/>
+    <circle cx="100" cy="372" r="17" fill="#D97A3D"/>
+
+    <path d="M276,300 Q312,325 308,368" fill="none" stroke-width="26"/>
+    <path d="M276,300 Q312,325 308,368" fill="none" stroke="#D97A3D" stroke-width="20"/>
+    <circle cx="308" cy="372" r="17" fill="#D97A3D"/>
+  </g>
+
+  <!-- lucky toy: Parmak Dostlari pouch in right hand -->
+  <g stroke="#4A2E17" stroke-width="6" stroke-linejoin="round">
+    <path d="M296,378 Q308,364 320,378 L318,410 Q308,420 298,410 Z" fill="#F2A65A"/>
+    <path d="M300,380 Q308,372 316,380" fill="none" stroke-width="4"/>
+    <circle cx="304" cy="396" r="3.4" fill="#4A2E17"/>
+    <circle cx="312" cy="396" r="3.4" fill="#4A2E17"/>
+  </g>
+
+  <!-- ears -->
+  <g stroke="#4A2E17" stroke-width="7" stroke-linejoin="round">
+    <ellipse cx="138" cy="82" rx="30" ry="42" transform="rotate(-18 138 82)" fill="#D97A3D"/>
+    <ellipse cx="262" cy="82" rx="30" ry="42" transform="rotate(18 262 82)" fill="#D97A3D"/>
+    <ellipse cx="142" cy="88" rx="15" ry="24" transform="rotate(-18 142 88)" fill="#FFF3E0"/>
+    <ellipse cx="258" cy="88" rx="15" ry="24" transform="rotate(18 258 88)" fill="#FFF3E0"/>
+  </g>
+
+  <!-- head -->
+  <g stroke="#4A2E17" stroke-width="8" stroke-linejoin="round">
+    <circle cx="200" cy="155" r="97" fill="#D97A3D"/>
+  </g>
+
+  <!-- muzzle patch -->
+  <ellipse cx="200" cy="182" rx="58" ry="44" fill="#FFF3E0"/>
+
+  <!-- face -->
+  <g>
+    <ellipse cx="168" cy="152" rx="18" ry="22" fill="#ffffff"/>
+    <ellipse cx="232" cy="152" rx="18" ry="22" fill="#ffffff"/>
+    <circle cx="169" cy="158" r="9" fill="#4A2E17"/>
+    <circle cx="233" cy="158" r="9" fill="#4A2E17"/>
+    <circle cx="173" cy="149" r="3.6" fill="#ffffff"/>
+    <circle cx="237" cy="149" r="3.6" fill="#ffffff"/>
+    <ellipse cx="146" cy="188" rx="16" ry="9" fill="#FF8FA3" opacity="0.5"/>
+    <ellipse cx="254" cy="188" rx="16" ry="9" fill="#FF8FA3" opacity="0.5"/>
+    <ellipse cx="200" cy="176" rx="7" ry="5" fill="#7A4A22"/>
+    <path d="M182,202 Q200,214 218,202" fill="none" stroke="#4A2E17" stroke-width="6" stroke-linecap="round"/>
+  </g>
+</svg>
